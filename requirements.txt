@@ -1,0 +1,11 @@
+pandas
+numpy
+pyarrow
+scikit-learn
+torch
+optuna
+shap
+holidays
+tensorboard
+lakeapi
+matplotlib
